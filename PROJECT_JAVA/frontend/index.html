@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital System – Đăng Nhập</title>
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: var(--bg);
+    }
+
+    .login-wrapper {
+      display: flex;
+      width: 100%;
+      max-width: 900px;
+      min-height: 520px;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* Left panel */
+    .login-left {
+      flex: 1;
+      background: linear-gradient(145deg, #bfdbfe 0%, #93c5fd 50%, #60a5fa 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 32px;
+      text-align: center;
+    }
+
+    .login-left .brand-icon {
+      width: 90px;
+      height: 90px;
+      background: rgba(255, 255, 255, 0.35);
+      border-radius: var(--radius-xl);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.2);
+    }
+
+    .login-left h1 {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 800;
+      color: #1d4ed8;
+      margin-bottom: 6px;
+    }
+
+    .login-left p {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #3b82f6;
+      text-transform: uppercase;
+    }
+
+    /* Right panel */
+    .login-right {
+      flex: 1;
+      background: var(--card);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 40px;
+    }
+
+    .login-logo-small {
+      width: 70px;
+      height: 70px;
+      background: var(--primary-soft);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+
+    .login-right h2 {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .login-right .welcome {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    .login-form {
+      width: 100%;
+      max-width: 340px;
+    }
+
+    .login-input-wrap {
+      position: relative;
+      margin-bottom: 14px;
+    }
+
+    .login-input-wrap svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+    }
+
+    .login-input-wrap input {
+      width: 100%;
+      padding: 11px 14px 11px 40px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg);
+      color: var(--text-primary);
+      font-size: 14px;
+      transition: border-color 0.2s;
+    }
+
+    .login-input-wrap input:focus {
+      border-color: var(--primary);
+      outline: none;
+      background: var(--card);
+    }
+
+    .login-input-wrap .toggle-pw {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+
+    .forgot-link {
+      text-align: right;
+      margin-bottom: 18px;
+    }
+
+    .forgot-link a {
+      font-size: 12px;
+      color: var(--primary);
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 12px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      border: none;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+      transition: all 0.2s;
+    }
+
+    .btn-login:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .support-text {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    @media(max-width:640px) {
+      .login-left {
+        display: none;
+      }
+
+      .login-right {
+        padding: 32px 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="login-wrapper">
+    <!-- Left branding panel -->
+    <div class="login-left">
+      <div class="login-logo-small">
+        <img src="../frontend/assets/images/hospital-logo.png">
+      </div>
+      <h1>HOSPITAL SYSTEM</h1>
+      <p>Quản lý bệnh viện hiện đại</p>
+    </div>
+
+    <!-- Right login form -->
+    <div class="login-right">
+      <div class="login-logo-small">
+        <img src="../frontend/assets/images/hospital-logo.png">
+      </div>
+      <h2>ĐĂNG NHẬP</h2>
+      <p class="welcome">Chào mừng Admin Nam quay trở lại!</p>
+
+      <div class="login-form">
+        <div class="login-input-wrap">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+          </svg>
+          <input type="text" id="login-username" placeholder="Tên đăng nhập" value="admin">
+        </div>
+        <div class="login-input-wrap">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          <input type="password" id="login-password" placeholder="Mật khẩu">
+          <span class="toggle-pw" onclick="togglePasswordVisibility()">👁</span>
+        </div>
+        <div class="forgot-link"><a href="#">Quên mật khẩu?</a></div>
+        <button class="btn-login" onclick="doLogin()">ĐĂNG NHẬP</button>
+        <p class="support-text">Hỗ trợ kỹ thuật: support@hms.com</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script>
+    function togglePasswordVisibility() {
+      const input = document.getElementById('login-password');
+      input.type = input.type === 'password' ? 'text' : 'password';
+    }
+    async function doLogin() {
+      const u = document.getElementById('login-username').value.trim();
+      const p = document.getElementById('login-password').value.trim();
+      if (!u || !p) { alert('Vui lòng nhập tên đăng nhập và mật khẩu'); return; }
+      
+      const btn = document.querySelector('.btn-login');
+      const originalText = btn.textContent;
+      btn.textContent = 'Đang kiểm tra...';
+      btn.disabled = true;
+
+      try {
+        // Gọi hàm login thật từ api.js
+        const result = await login(u, p);
+        if (result.success) {
+          window.location.href = 'pages/dashboard.html';
+        } else {
+          alert(result.message);
+          btn.textContent = originalText;
+          btn.disabled = false;
+        }
+      } catch (err) {
+        alert('Không thể kết nối tới Server. Vui lòng kiểm tra Java Backend!');
+        btn.textContent = originalText;
+        btn.disabled = false;
+      }
+    }
+    document.getElementById('login-password').addEventListener('keydown', e => {
+      if (e.key === 'Enter') doLogin();
+    });
+  </script>
+</body>
+
+</html>

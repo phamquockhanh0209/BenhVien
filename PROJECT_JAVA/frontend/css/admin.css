@@ -1,0 +1,37 @@
+/* Admin / Settings / Users page styles */
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+.settings-card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+.settings-card-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px; border-bottom: 1px solid var(--border-light);
+  font-weight: 600; font-size: 14px;
+}
+.settings-card-header svg { color: var(--primary); }
+.settings-card-body { padding: 20px; }
+
+/* Theme toggle */
+.theme-options { display: flex; gap: 12px; margin-top: 12px; }
+.theme-option {
+  flex: 1; border: 2px solid var(--border);
+  border-radius: var(--radius); padding: 10px;
+  text-align: center; cursor: pointer; transition: all var(--transition);
+  font-size: 12px; font-weight: 600;
+}
+.theme-option.active { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
+.theme-preview {
+  height: 44px; border-radius: var(--radius-sm);
+  margin-bottom: 6px; overflow: hidden;
+  display: flex;
+}
+.theme-preview-light { background: linear-gradient(to right, #e8f0fe 30%, #f0f5ff 70%); }
+.theme-preview-dark { background: linear-gradient(to right, #1e293b 30%, #0f172a 70%); }

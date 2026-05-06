@@ -1,0 +1,19 @@
+/* Billing page styles */
+.billing-summary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  color: #fff;
+  margin-bottom: 24px;
+}
+.billing-summary h3 { font-size: 13px; opacity: 0.8; margin-bottom: 4px; }
+.billing-total-value { font-family: var(--font-display); font-size: 36px; font-weight: 700; }
+.billing-treatment-list { margin-bottom: 20px; }
+.billing-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 0; border-bottom: 1px solid var(--border-light);
+  font-size: 13px;
+}
+.billing-row:last-child { border-bottom: none; }
+.billing-row .item-name { font-weight: 500; }
+.billing-row .item-price { font-weight: 600; color: var(--primary); }

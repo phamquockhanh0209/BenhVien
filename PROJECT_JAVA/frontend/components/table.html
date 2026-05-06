@@ -1,0 +1,70 @@
+<!-- ============================================
+     REUSABLE TABLE COMPONENT
+     Usage: inject via JS or include inline.
+     Wrap any <table> in .table-wrap for styling.
+     
+     Pagination controls (add below any table):
+     <div class="table-pagination">...</div>
+============================================ -->
+<style>
+/* ---- Table Pagination ---- */
+.table-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-top: 1px solid var(--border-light);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.pagination-pages {
+  display: flex;
+  gap: 4px;
+}
+.page-btn {
+  width: 30px; height: 30px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: 12px; font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: all var(--transition);
+}
+.page-btn:hover { background: var(--primary-soft); color: var(--primary); border-color: var(--primary); }
+.page-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+.page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* ---- Empty State ---- */
+.table-empty {
+  text-align: center;
+  padding: 48px 24px;
+  color: var(--text-muted);
+}
+.table-empty .empty-icon { font-size: 40px; margin-bottom: 12px; }
+.table-empty h4 { font-size: 15px; font-weight: 600; color: var(--text-secondary); margin-bottom: 4px; }
+.table-empty p { font-size: 13px; }
+
+/* ---- Loading Skeleton ---- */
+.skeleton {
+  background: linear-gradient(90deg, var(--border-light) 25%, var(--border) 50%, var(--border-light) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.skeleton-row td { padding: 14px 16px; }
+.skeleton-line { height: 14px; border-radius: 999px; }
+.skeleton-avatar { width: 32px; height: 32px; border-radius: 50%; flex-shrink: 0; }
+
+/* ---- Table sort indicator ---- */
+th.sortable { cursor: pointer; user-select: none; }
+th.sortable:hover { color: var(--primary); }
+th.sortable::after { content: ' ↕'; font-size: 10px; opacity: 0.4; }
+th.sort-asc::after { content: ' ↑'; opacity: 1; color: var(--primary); }
+th.sort-desc::after { content: ' ↓'; opacity: 1; color: var(--primary); }
+</style>
